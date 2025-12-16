@@ -57,7 +57,6 @@ I'm an aspiring Information Technology student with a strong focus on **Machine 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srinivasanjanani6@gmail.com)
 
 ---
-
 ### 📈 My GitHub Activity
 
-[![Janani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=janani-0111&show_icons=true&theme=dark&rank_icon=github)](https://github.com/janani-0111)
+[![Janani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=janani0111&show_icons=true&theme=dark&rank_icon=github)](https://github.com/janani0111)
